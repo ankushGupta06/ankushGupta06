@@ -17,7 +17,17 @@
 
   [ SYSTEM: ONLINE ] || [ BUILD: FULL_STACK x ML ] || [ LOC: IND ]
 ██████████████████████████████████████████████████████████████████████████████
+```
+</div>
 
+<br>
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        
+```text
 ┌─[ ROOT@ANKUSH ]─────────────────────┐
 │ USER_DATA_STREAM                    │
 ├─────────────────────────────────────┤
@@ -32,9 +42,12 @@
 │ > System Architecture Scalability   │
 │ > Deep Learning Optimization        │
 └─────────────────────────────────────┘
-</td>
-  <td width="50%" valign="top">
+```
 
+      </td>
+      <td width="50%" valign="top">
+
+```text
 ┌─[ SYSTEM_RESOURCES // MODULES ]─────┐
 │ INITIALIZED_DEPENDENCIES            │
 ├─────────────────────────────────────┤
@@ -53,10 +66,18 @@
 │ ├── Node/Express....[ACTIVE]        │
 │ └── Docker/PgSQL....[ACTIVE]        │
 └─────────────────────────────────────┘
+```
 
-</td>
-</tr>
+      </td>
+    </tr>
+  </table>
+</div>
 
+<br>
+
+<div align="center">
+
+```text
 ╔════════════════════════════════════════════════════════════════════════════╗
 ║ [PROCESS_MONITOR] // ACTIVE_THREADS (5)                                    ║
 ╠════════════════════════════════════════════════════════════════════════════╣
@@ -79,7 +100,14 @@
 ║         >> Multi-output ML model cross-referencing 8,000+ data nodes.      ║
 ║                                                                            ║
 ╚════════════════════════════════════════════════════════════════════════════╝
+```
+</div>
 
+<br>
+
+<div align="center">
+
+```text
 ┌─[ GITHUB_METRICS ]─────────────────────────────────────────────────────────┐
 │  TOTAL_COMMITS.....: 1250+                                                 │
 │  ACTIVITY_MAP......: [ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░ ] >> STATUS: OPTIMAL            │
@@ -88,3 +116,15 @@
 │  PROBLEMS_SOLVED...: 400+                                                  │
 │  EXECUTION_STATUS..: [ ▓▓▓▓▓▓▓▓░░░░░░░░░░░ ] >> RANK: 1600+                │
 └────────────────────────────────────────────────────────────────────────────┘
+```
+</div>
+
+<br>
+
+<div align="center">
+  
+  [![LinkedIn](https://img.shields.io/badge/PING_LINKEDIN-CONNECTED-00E5FF?style=for-the-badge&labelColor=05070A&color=0B1820)](https://linkedin.com/in/iam-ankushgupta)
+  [![LeetCode](https://img.shields.io/badge/PING_LEETCODE-CONNECTED-00E5FF?style=for-the-badge&labelColor=05070A&color=0B1820)](https://leetcode.com/ankushgupta06/)
+  [![Email](https://img.shields.io/badge/PING_EMAIL-iamankushgupta68@gmail.com-00E5FF?style=for-the-badge&labelColor=05070A&color=0B1820)](mailto:iamankushgupta68@gmail.com)
+
+</div>
