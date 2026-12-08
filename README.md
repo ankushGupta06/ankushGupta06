@@ -29,6 +29,12 @@ I'm a B.Tech student from India with a passion for building innovative web appli
   <img src="https://skillicons.dev/icons?i=python,html,css,js,ts,mysql,sklearn,opencv,sequelize,react,nodejs,express,mongodb,postgres,aws,docker,git,github,vscode,linux" />
 </p> -->
 ---
+<div align = "center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tetris-contrib-dark.svg">
+  <img alt="Tetris Contribution Graph" src="./assets/tetris-contrib.svg" width="100%">
+</picture>
+</div>
+---
 
 ### 🔗 Connect with Me
 
