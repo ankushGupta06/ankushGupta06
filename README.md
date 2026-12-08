@@ -50,13 +50,13 @@ I'm a B.Tech student from India with a passion for building innovative web appli
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankushGupta06&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=007acc&text_color=333333&icon_color=ffcc00&rank_icon=github&include_all_commits=true" />
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankushGupta06&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=007acc&text_color=333333&icon_color=ffcc00&rank_icon=github&include_all_commits=true" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankushGupta06&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=007acc&text_color=333333&langs_count=8" />
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankushGupta06&bg_color=ffffff&color=007acc&line=ffcc00&point=007acc&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankushGupta06&bg_color=ffffff&color=007acc&line=ffcc00&point=007acc&area=true&hide_border=true&custom_title=Contribution%20Activity" /> -->
 
 <br/>
 
