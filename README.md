@@ -46,28 +46,23 @@ I'm a B.Tech student from India with a passion for building innovative web appli
 
 ---
 
-## 📊 My GitHub Stats
+## 📊 GitHub Analytics
 
-<p align="center">
-  <!-- <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=ankushGupta06&theme=flat&no-bg=true&margin-w=15" />
-  </a> -->
-</p>
+<div align="center">
 
-<table border="0" align="center">
-  <tr>
-    <td width="50%" align="center">
-       <img src="https://github-readme-stats.vercel.app/api?username=ankushGupta06&show_icons=true&bg_color=ffffff&title_color=007acc&text_color=333333&icon_color=ffcc00&hide_border=true&count_private=true" />
-    </td>
-    <td width="50%" align="center">
-       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankushGupta06&layout=compact&bg_color=ffffff&title_color=007acc&text_color=333333&hide_border=true" />
-    </td>
-  </tr>
-</table>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankushGupta06&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=007acc&text_color=333333&icon_color=ffcc00&rank_icon=github&include_all_commits=true" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankushGupta06&bg_color=f5f5f5&color=007acc&line=ffcc00&point=007acc&hide_border=true&area=true" />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankushGupta06&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=007acc&text_color=333333&langs_count=8" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankushGupta06&bg_color=ffffff&color=007acc&line=ffcc00&point=007acc&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=ankushGupta06&theme=default&hide_border=true&background=FFFFFF&ring=007ACC&fire=FFCC00&currStreakLabel=007ACC&sideLabels=333333&dates=666666" />
+
+</div>
 
 ---
 
