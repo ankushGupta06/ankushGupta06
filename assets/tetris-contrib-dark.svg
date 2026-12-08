@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 795 156" width="100%" role="img" aria-label="Tetris GitHub Contribution Graph">
+  <style>
+    /* === THEME PALETTE (Default: Classic GitHub Light) === */
+    :root {
+      --bg: #ffffff;
+      --border: #d0d7de;
+      --text: #656d76;
+      --c0: #ebedf0; /* Empty cell */
+      --c1: #9be9a8; /* Level 1 */
+      --c2: #40c463; /* Level 2 */
+      --c3: #30a14e; /* Level 3 */
+      --c4: #216e39; /* Level 4 */
+      --flash: #00e5ff; /* Line clear flash */
+    }
+
+    /* Uncomment for GitHub Dark Theme:
+    :root {
+      --bg: #0d1117; --border: #30363d; --text: #848d97;
+      --c0: #161b22; --c1: #0e4429; --c2: #006d32; --c3: #26a641; --c4: #39d353;
+      --flash: #ffffff;
+    }
+    */
+
+    /* Uncomment for Cyberpunk Light Theme:
+    :root {
+      --bg: #f8fafc; --border: #cbd5e1; --text: #475569;
+      --c0: #e2e8f0; --c1: #a5f3fc; --c2: #22d3ee; --c3: #f472b6; --c4: #ec4899;
+      --flash: #06b6d4;
+    }
+    */
+
+    .board-bg { fill: var(--bg); stroke: var(--border); stroke-width: 1; }
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 10px; fill: var(--text); }
+    .c0 { fill: var(--c0); }
+    .c1 { fill: var(--c1); }
+    .c2 { fill: var(--c2); }
+    .c3 { fill: var(--c3); }
+    .c4 { fill: var(--c4); }
+
+    /* Existing upper contribution stack drops down 1 row (14px) after line clear */
+    .upper-stack {
+      animation: stackDrop 15s steps(1, end) infinite;
+    }
+    @keyframes stackDrop {
+      0%, 84% { transform: translateY(0px); }
+      86%, 96% { transform: translateY(14px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Bottom row (Row 6) flashes and clears once all 5 gaps are filled */
+    .row6-clear {
+      animation: lineClear 15s steps(1, end) infinite;
+    }
+    @keyframes lineClear {
+      0%, 73% { opacity: 1; }
+      75%, 79%, 83% { opacity: 1; fill: var(--flash); }
+      77%, 81% { opacity: 0.25; }
+      85%, 96% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    /* Piece 1: I-piece (4x1) drops into Cols 6..9, Row 6 */
+    .p1 { animation: dropP1 15s steps(1, end) infinite; }
+    @keyframes dropP1 {
+      0% { opacity: 0; transform: translate(92px, 28px); }
+      2% { opacity: 1; transform: translate(92px, 28px); }
+      4% { transform: translate(106px, 42px); }
+      6% { transform: translate(106px, 56px); }
+      8% { transform: translate(120px, 70px); }
+      10% { transform: translate(120px, 84px); }
+      12% { transform: translate(120px, 98px); }
+      14%, 73% { opacity: 1; transform: translate(120px, 112px); }
+      75%, 79%, 83% { opacity: 1; transform: translate(120px, 112px); filter: brightness(1.5); }
+      77%, 81% { opacity: 0.25; transform: translate(120px, 112px); }
+      85%, 100% { opacity: 0; transform: translate(92px, 28px); }
+    }
+
+    /* Piece 2: O-piece (2x2) drops into Cols 18..19, Rows 5..6 */
+    .p2 { animation: dropP2 15s steps(1, end) infinite; }
+    @keyframes dropP2 {
+      0%, 15% { opacity: 0; transform: translate(260px, 28px); }
+      16% { opacity: 1; transform: translate(260px, 28px); }
+      18% { transform: translate(274px, 42px); }
+      20% { transform: translate(274px, 56px); }
+      22% { transform: translate(288px, 70px); }
+      24% { transform: translate(288px, 84px); }
+      26%, 84% { opacity: 1; transform: translate(288px, 98px); }
+      86%, 96% { opacity: 1; transform: translate(288px, 112px); }
+      100% { opacity: 0; transform: translate(260px, 28px); }
+    }
+
+    /* Piece 3: T-piece drops into Cols 28..30, Rows 5..6 */
+    .p3 { animation: dropP3 15s steps(1, end) infinite; }
+    @keyframes dropP3 {
+      0%, 29% { opacity: 0; transform: translate(400px, 28px); }
+      30% { opacity: 1; transform: translate(400px, 28px); }
+      32% { transform: translate(414px, 42px); }
+      34% { transform: translate(414px, 56px); }
+      36% { transform: translate(428px, 70px); }
+      38% { transform: translate(428px, 84px); }
+      40%, 84% { opacity: 1; transform: translate(428px, 98px); }
+      86%, 96% { opacity: 1; transform: translate(428px, 112px); }
+      100% { opacity: 0; transform: translate(400px, 28px); }
+    }
+
+    /* Piece 4: S-piece drops into Cols 38..40, Rows 5..6 */
+    .p4 { animation: dropP4 15s steps(1, end) infinite; }
+    @keyframes dropP4 {
+      0%, 43% { opacity: 0; transform: translate(540px, 28px); }
+      44% { opacity: 1; transform: translate(540px, 28px); }
+      46% { transform: translate(554px, 42px); }
+      48% { transform: translate(554px, 56px); }
+      50% { transform: translate(568px, 70px); }
+      52% { transform: translate(568px, 84px); }
+      54%, 84% { opacity: 1; transform: translate(568px, 98px); }
+      86%, 96% { opacity: 1; transform: translate(568px, 112px); }
+      100% { opacity: 0; transform: translate(540px, 28px); }
+    }
+
+    /* Piece 5: L-piece drops into Cols 46..48, Rows 5..6 */
+    .p5 { animation: dropP5 15s steps(1, end) infinite; }
+    @keyframes dropP5 {
+      0%, 57% { opacity: 0; transform: translate(652px, 28px); }
+      58% { opacity: 1; transform: translate(652px, 28px); }
+      60% { transform: translate(666px, 42px); }
+      62% { transform: translate(666px, 56px); }
+      64% { transform: translate(680px, 70px); }
+      66% { transform: translate(680px, 84px); }
+      68%, 84% { opacity: 1; transform: translate(680px, 98px); }
+      86%, 96% { opacity: 1; transform: translate(680px, 112px); }
+      100% { opacity: 0; transform: translate(652px, 28px); }
+    }
+  </style>
+
+  <defs>
+    
+    <pattern id="gh-grid" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="translate(36, 28)">
+      <rect width="11" height="11" rx="2" ry="2" class="c0" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="794" height="155" rx="6" class="board-bg" />
+
+  
+  <g class="lbl">
+    <text x="36" y="18">Jan</text><text x="92" y="18">Feb</text><text x="162" y="18">Mar</text>
+    <text x="218" y="18">Apr</text><text x="288" y="18">May</text><text x="344" y="18">Jun</text>
+    <text x="400" y="18">Jul</text><text x="470" y="18">Aug</text><text x="526" y="18">Sep</text>
+    <text x="596" y="18">Oct</text><text x="652" y="18">Nov</text><text x="722" y="18">Dec</text>
+  </g>
+
+  
+  <g class="lbl">
+    <text x="10" y="51">Mon</text>
+    <text x="10" y="79">Wed</text>
+    <text x="10" y="107">Fri</text>
+  </g>
+
+  
+  <rect x="36" y="28" width="739" height="95" fill="url(#gh-grid)" />
+
+  
+  <g class="upper-stack">
+    
+    <rect x="36" y="84" width="11" height="11" rx="2" class="c2" />
+    <rect x="36" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="50" y="70" width="11" height="11" rx="2" class="c1" />
+    <rect x="50" y="84" width="11" height="11" rx="2" class="c4" />
+    <rect x="50" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="64" y="84" width="11" height="11" rx="2" class="c3" />
+    <rect x="64" y="98" width="11" height="11" rx="2" class="c4" />
+    <rect x="78" y="98" width="11" height="11" rx="2" class="c1" />
+
+    
+    <rect x="176" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="190" y="70" width="11" height="11" rx="2" class="c3" />
+    <rect x="190" y="84" width="11" height="11" rx="2" class="c4" />
+    <rect x="190" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="204" y="56" width="11" height="11" rx="2" class="c1" />
+    <rect x="204" y="70" width="11" height="11" rx="2" class="c2" />
+    <rect x="204" y="84" width="11" height="11" rx="2" class="c3" />
+    <rect x="204" y="98" width="11" height="11" rx="2" class="c4" />
+    <rect x="218" y="84" width="11" height="11" rx="2" class="c2" />
+    <rect x="218" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="232" y="98" width="11" height="11" rx="2" class="c1" />
+
+    
+    <rect x="316" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="330" y="70" width="11" height="11" rx="2" class="c2" />
+    <rect x="330" y="84" width="11" height="11" rx="2" class="c4" />
+    <rect x="330" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="344" y="84" width="11" height="11" rx="2" class="c1" />
+    <rect x="344" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="358" y="70" width="11" height="11" rx="2" class="c3" />
+    <rect x="358" y="84" width="11" height="11" rx="2" class="c4" />
+    <rect x="358" y="98" width="11" height="11" rx="2" class="c4" />
+    <rect x="372" y="98" width="11" height="11" rx="2" class="c2" />
+
+    
+    <rect x="470" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="484" y="70" width="11" height="11" rx="2" class="c1" />
+    <rect x="484" y="84" width="11" height="11" rx="2" class="c3" />
+    <rect x="484" y="98" width="11" height="11" rx="2" class="c4" />
+    <rect x="498" y="84" width="11" height="11" rx="2" class="c2" />
+    <rect x="498" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="512" y="98" width="11" height="11" rx="2" class="c1" />
+
+    
+    <rect x="610" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="624" y="84" width="11" height="11" rx="2" class="c4" />
+    <rect x="624" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="638" y="70" width="11" height="11" rx="2" class="c2" />
+    <rect x="638" y="84" width="11" height="11" rx="2" class="c3" />
+    <rect x="638" y="98" width="11" height="11" rx="2" class="c4" />
+
+    
+    <rect x="722" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="736" y="70" width="11" height="11" rx="2" class="c3" />
+    <rect x="736" y="84" width="11" height="11" rx="2" class="c4" />
+    <rect x="736" y="98" width="11" height="11" rx="2" class="c3" />
+    <rect x="750" y="84" width="11" height="11" rx="2" class="c1" />
+    <rect x="750" y="98" width="11" height="11" rx="2" class="c2" />
+    <rect x="764" y="98" width="11" height="11" rx="2" class="c4" />
+  </g>
+
+  
+  <g class="row6-clear">
+    
+    <rect x="36" y="112" width="11" height="11" rx="2" class="c4" /><rect x="50" y="112" width="11" height="11" rx="2" class="c3" />
+    <rect x="64" y="112" width="11" height="11" rx="2" class="c4" /><rect x="78" y="112" width="11" height="11" rx="2" class="c2" />
+    <rect x="92" y="112" width="11" height="11" rx="2" class="c3" /><rect x="106" y="112" width="11" height="11" rx="2" class="c1" />
+    
+    <rect x="176" y="112" width="11" height="11" rx="2" class="c3" /><rect x="190" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="204" y="112" width="11" height="11" rx="2" class="c2" /><rect x="218" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="232" y="112" width="11" height="11" rx="2" class="c3" /><rect x="246" y="112" width="11" height="11" rx="2" class="c1" />
+    <rect x="260" y="112" width="11" height="11" rx="2" class="c2" /><rect x="274" y="112" width="11" height="11" rx="2" class="c3" />
+    
+    <rect x="316" y="112" width="11" height="11" rx="2" class="c4" /><rect x="330" y="112" width="11" height="11" rx="2" class="c3" />
+    <rect x="344" y="112" width="11" height="11" rx="2" class="c2" /><rect x="358" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="372" y="112" width="11" height="11" rx="2" class="c3" /><rect x="386" y="112" width="11" height="11" rx="2" class="c1" />
+    <rect x="400" y="112" width="11" height="11" rx="2" class="c2" /><rect x="414" y="112" width="11" height="11" rx="2" class="c4" />
+    
+    <rect x="470" y="112" width="11" height="11" rx="2" class="c3" /><rect x="484" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="498" y="112" width="11" height="11" rx="2" class="c2" /><rect x="512" y="112" width="11" height="11" rx="2" class="c3" />
+    <rect x="526" y="112" width="11" height="11" rx="2" class="c1" /><rect x="540" y="112" width="11" height="11" rx="2" class="c2" />
+    <rect x="554" y="112" width="11" height="11" rx="2" class="c4" />
+    
+    <rect x="596" y="112" width="11" height="11" rx="2" class="c2" /><rect x="610" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="624" y="112" width="11" height="11" rx="2" class="c3" /><rect x="638" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="652" y="112" width="11" height="11" rx="2" class="c1" /><rect x="666" y="112" width="11" height="11" rx="2" class="c2" />
+    
+    <rect x="722" y="112" width="11" height="11" rx="2" class="c3" /><rect x="736" y="112" width="11" height="11" rx="2" class="c4" />
+    <rect x="750" y="112" width="11" height="11" rx="2" class="c2" /><rect x="764" y="112" width="11" height="11" rx="2" class="c3" />
+  </g>
+
+  
+  
+  <g class="p1 c4">
+    <rect x="0" y="0" width="11" height="11" rx="2" />
+    <rect x="14" y="0" width="11" height="11" rx="2" />
+    <rect x="28" y="0" width="11" height="11" rx="2" />
+    <rect x="42" y="0" width="11" height="11" rx="2" />
+  </g>
+
+  
+  <g class="p2 c3">
+    <rect x="0" y="0" width="11" height="11" rx="2" />
+    <rect x="14" y="0" width="11" height="11" rx="2" />
+    <rect x="0" y="14" width="11" height="11" rx="2" class="row6-clear" />
+    <rect x="14" y="14" width="11" height="11" rx="2" class="row6-clear" />
+  </g>
+
+  
+  <g class="p3 c4">
+    <rect x="14" y="0" width="11" height="11" rx="2" />
+    <rect x="0" y="14" width="11" height="11" rx="2" class="row6-clear" />
+    <rect x="14" y="14" width="11" height="11" rx="2" class="row6-clear" />
+    <rect x="28" y="14" width="11" height="11" rx="2" class="row6-clear" />
+  </g>
+
+  
+  <g class="p4 c2">
+    <rect x="14" y="0" width="11" height="11" rx="2" />
+    <rect x="28" y="0" width="11" height="11" rx="2" />
+    <rect x="0" y="14" width="11" height="11" rx="2" class="row6-clear" />
+    <rect x="14" y="14" width="11" height="11" rx="2" class="row6-clear" />
+  </g>
+
+  
+  <g class="p5 c3">
+    <rect x="0" y="0" width="11" height="11" rx="2" />
+    <rect x="0" y="14" width="11" height="11" rx="2" class="row6-clear" />
+    <rect x="14" y="14" width="11" height="11" rx="2" class="row6-clear" />
+    <rect x="28" y="14" width="11" height="11" rx="2" class="row6-clear" />
+  </g>
+
+  
+  <text x="36" y="144" class="lbl">Tetris Mode • 1 Line Cleared</text>
+  <text x="640" y="144" class="lbl">Less</text>
+  <rect x="668" y="135" width="11" height="11" rx="2" class="c0" />
+  <rect x="682" y="135" width="11" height="11" rx="2" class="c1" />
+  <rect x="696" y="135" width="11" height="11" rx="2" class="c2" />
+  <rect x="710" y="135" width="11" height="11" rx="2" class="c3" />
+  <rect x="724" y="135" width="11" height="11" rx="2" class="c4" />
+  <text x="740" y="144" class="lbl">More</text>
+</svg>
